@@ -1,0 +1,19 @@
+{
+  "name": "sous-frontend",
+  "version": "0.1.0",
+  "description": "Frontend for the Sous recipe viewer",
+  "author": "Avery Keuben",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:website": "pnpm --filter @recipe/website dev",
+    "dev:pwa": "pnpm --filter @recipe/pwa dev",
+    "dev:tauri": "pnpm --filter @recipe/tauri tauri dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}
