@@ -7,11 +7,12 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev:website": "pnpm --filter @recipe/website dev",
-    "dev:pwa": "pnpm --filter @recipe/pwa dev",
-    "dev:tauri": "pnpm --filter @recipe/tauri tauri dev",
-    "build": "pnpm -r build",
-    "typecheck": "pnpm -r typecheck"
+    "dev:website": "pnpm --filter @sous/website dev",
+    "dev:pwa": "pnpm --filter @sous/pwa dev",
+    "dev:tauri": "pnpm --filter @sous/tauri tauri:dev",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "check": "pnpm typecheck && pnpm build"
   },
   "devDependencies": {
     "typescript": "^5.9.0"

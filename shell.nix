@@ -1,17 +1,14 @@
 { pkgs ? import <nixpkgs> {} }:
 pkgs.mkShell {
-    nativeBuildInputs = with pkgs; [
-        nodejs
-            pnpm
-            openjdk25
-            gradle
-    ];
-
-    buildInputs = with pkgs; [
-        xz
-    ];
-
-    LD_LIBRARY_PATH = with pkgs; lib.makeLibraryPath [
-        xz
-    ];
+  packages = with pkgs; [
+    nodejs_22
+    pnpm
+    jdk25
+    gradle
+    rustc
+    cargo
+    rustfmt
+    clippy
+    xz
+  ];
 }
